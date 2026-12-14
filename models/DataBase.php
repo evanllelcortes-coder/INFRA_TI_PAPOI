@@ -2,6 +2,7 @@
     class DataBase{
         #  Conexion Azure
         //Comentario prueba
+        //PAPOI
         public static function connection(){
             $hostname = "servidor-papoi.mysql.database.azure.com";
             $port = "3306";
